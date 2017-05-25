@@ -21,7 +21,7 @@
 * Progress bar
 * Scroll to top behavior
 
-### Custom Timers
+#### Custom Timers
 **MVP**
 * Prep page?
 * Shows current instructions
